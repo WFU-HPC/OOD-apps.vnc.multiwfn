@@ -1,0 +1,12 @@
+---
+name: Multiwfn
+category: Interactive Apps
+subcategory: "02. Physics, Biophysics, and Chemistry"
+role: batch_connect
+description: |
+  Multiwfn is a very powerful program for realizing electronic wavefunction
+  analysis, which is a key ingredient of quantum chemistry. Multiwfn is free,
+  open-source, high-efficient, very user-friendly and flexible, it supports
+  almost all of the most important wavefunction analysis methods.
+tile:
+  sub_caption: ""
